@@ -1,0 +1,4 @@
+2026-03-30 10:12:57.557 | INFO  | [main] | com.demo.base.BaseTest | 测试日志输出
+2026-03-30 10:15:16.275 | INFO  | [main] | com.demo.base.BaseTest | 测试日志输出
+2026-03-30 10:24:58.157 | INFO  | [main] | com.demo.testcase.ConfigUtilTest | 测试日志
+2026-03-30 10:25:06.949 | INFO  | [main] | com.demo.testcase.ConfigUtilTest | 测试日志
